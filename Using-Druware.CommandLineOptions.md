@@ -1,5 +1,3 @@
-# Using Druware.CommandLineOptions
-
 The Druware.CommandLineOptions project is a simple tool for quickly creating, supporting
 and managing a parsing and processing object for the command line options your program 
 supports. 
